@@ -1,0 +1,9 @@
+FROM docker.n8n.io/n8nio/n8n:latest
+
+ENV TZ=Asia/Jakarta
+ENV GENERIC_TIMEZONE=Asia/Jakarta
+ENV N8N_PORT=5678
+ENV N8N_PROTOCOL=https
+ENV N8N_PROXY_HOPS=1
+
+EXPOSE 5678
